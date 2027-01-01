@@ -6,7 +6,7 @@ Diskinity представляет собой браузерный аудиоп�
 
 ## Preview / Скриншот
 
-![Diskinity player preview](docs/preview.png)
+![Diskinity player preview](preview.png)
 
 The preview demonstrates the interface with a locally loaded track. Audio is not distributed with the project.
 
