@@ -1,42 +1,57 @@
-# Diskinity
+<p align="center">
+  <img src="Diskinity-logo.png" alt="Diskinity" width="360">
+</p>
 
-Diskinity is a local browser audio player with animated disc artwork, a reorderable queue and a background that adapts to album colors. Audio files stay on your device.
+## English
 
-Diskinity представляет собой браузерный аудиоплеер с анимированным диском, очередью с изменяемым порядком и фоном, который подстраивается под цвета обложки. Аудиофайлы остаются на вашем устройстве.
+Diskinity is a local browser audio player with an animated disc, a reorderable queue and a background that adapts to album artwork. Audio files stay on your device.
 
-## Preview / Скриншот
+### Preview
 
 ![Diskinity player preview](preview.png)
 
-The preview demonstrates the interface with a locally loaded track. Audio is not distributed with the project.
+The preview shows the interface with a locally loaded track. Audio is not distributed with the project.
+
+### Features
+
+- Rotating disc with stationary lighting
+- Background and branding colors adapted to the cover artwork
+- Drag and drop audio files and reorder the queue
+- Previous and next track controls, volume and seeking
+- Repeat modes for the playlist
+- Responsive layout and fullscreen support
+
+### Getting started
+
+Open index.html in a modern browser or [launch Diskinity](https://sewerdev.github.io/Diskinity/). Select audio files or drag them onto the player. Cover artwork is read from audio metadata when available.
+
+### Deployment
+
+GitHub Actions deploys the player to GitHub Pages from the main branch.
+
+## Русский
+
+Diskinity представляет собой локальный браузерный аудиоплеер с анимированным диском, очередью с изменяемым порядком и фоном, который подстраивается под обложку альбома. Аудиофайлы остаются на вашем устройстве.
+
+### Скриншот
+
+![Интерфейс Diskinity](preview.png)
 
 На скриншоте показан интерфейс с локально открытым треком. Аудиозаписи в состав проекта не входят.
 
-## Getting started / Запуск
+### Возможности
 
-Open `index.html` in a modern browser, then select audio files or drag them onto the player. You can also use the published GitHub Pages site when deployment is enabled.
+- Вращающийся диск с неподвижным освещением
+- Цвета фона и логотипа подстраиваются под обложку
+- Перетаскивание аудиофайлов и изменение порядка очереди
+- Переключение треков, громкость и перемотка
+- Режимы повтора плейлиста
+- Адаптивная вёрстка и полноэкранный режим
 
-Откройте `index.html` в современном браузере, затем выберите аудиофайлы или перетащите их в плеер. После настройки публикации можно пользоваться сайтом GitHub Pages.
+### Запуск
 
-## Features / Возможности
+Откройте index.html в современном браузере или [запустите Diskinity](https://sewerdev.github.io/Diskinity/). Выберите аудиофайлы или перетащите их в плеер. При наличии обложки плеер извлекает её из метаданных файла.
 
-- Local audio playback and cover extraction from supported tags.
-- Воспроизведение локальных файлов и извлечение обложек из поддерживаемых тегов.
-- Queue reordering, track navigation and repeat modes for the current track or the full queue.
-- Изменение порядка очереди, переключение треков и повтор одного трека или всей очереди.
-- Animated disc artwork with stationary reflections and adaptive colors.
-- Анимация диска с неподвижными бликами и адаптивными цветами.
-- Responsive layout, keyboard controls and a fullscreen button.
-- Адаптивная вёрстка, управление с клавиатуры и кнопка полного экрана.
+### Публикация
 
-## Controls / Управление
-
-Use Space for playback, Left and Right for track navigation, Up and Down for volume, M for mute and 0 to return to the start. Browser support determines which audio formats can be played.
-
-Пробел управляет воспроизведением, стрелки влево и вправо переключают треки, стрелки вверх и вниз меняют громкость, M отключает звук, а 0 возвращает к началу. Поддержка аудиоформатов зависит от браузера.
-
-## Deployment / Публикация
-
-The GitHub Actions workflow deploys `index.html` to GitHub Pages on pushes to the default branch. In repository Settings, open Pages and select GitHub Actions as the build source.
-
-Workflow GitHub Actions публикует `index.html` в GitHub Pages при отправке изменений в основную ветку. В настройках репозитория откройте Pages и выберите GitHub Actions как источник сборки.
+GitHub Actions публикует плеер на GitHub Pages из ветки main.
