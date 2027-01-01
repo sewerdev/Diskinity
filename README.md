@@ -7,54 +7,67 @@
 
 ## English
 
-Diskinity is a local browser audio player with an animated disc, a reorderable queue and a background that adapts to album artwork. Audio files stay on your device.
+Diskinity is a browser-based audio player inspired by physical records and album sleeves. Open your own audio files, watch the disc spin and explore a player whose colors follow the artwork. Your files stay on your device.
 
-### Preview
-
-![Diskinity player preview](preview.png)
-
-The preview shows the interface with a locally loaded track. Audio is not distributed with the project.
+**[Launch Diskinity](https://sewerdev.github.io/Diskinity/)**
 
 ### Features
 
-- Rotating disc with stationary lighting
-- Background and branding colors adapted to the cover artwork
-- Drag and drop audio files and reorder the queue
-- Previous and next track controls, volume and seeking
-- Repeat modes for the playlist
-- Responsive layout and fullscreen support
+- **Animated disc** shows the cover on a rotating disc with stationary lighting. Track changes and artwork updates animate smoothly.
+- **Adaptive colors** use the cover's average color to tint the background and logo.
+- **Cover and metadata support** reads embedded artwork, titles, artists and albums when available. You can also choose a cover and edit track details in the player.
+- **Playlist queue** accepts multiple files, supports drag and drop, and lets you reorder or remove tracks.
+- **Playback controls** include previous and next track, seeking, volume, mute, stop and repeat modes for the queue or a single track.
+- **Responsive layout** adapts to phones and desktops, with fullscreen support in compatible browsers.
+- **Language settings** switch between English and Russian and remember your choice on the device.
+- **Keyboard shortcuts** let you toggle playback with Space, change tracks with Left and Right, adjust volume with Up and Down, and mute with M.
+- **Local playback** requires no account or audio uploads. Format support depends on your browser.
+
+### Preview
+
+<table>
+  <tr>
+    <th>Desktop</th>
+    <th>Mobile</th>
+  </tr>
+  <tr>
+    <td width="74%"><img src="preview.png" alt="Diskinity desktop player"></td>
+    <td width="26%"><img src="mobile-preview.png" alt="Diskinity mobile player"></td>
+  </tr>
+</table>
+
+Screenshots show locally loaded tracks. Audio files are not included in the repository.
 
 ### Getting started
 
-Open index.html in a modern browser or [launch Diskinity](https://sewerdev.github.io/Diskinity/). Select audio files or drag them onto the player. Cover artwork is read from audio metadata when available.
+Open [Diskinity](https://sewerdev.github.io/Diskinity/) or open `index.html` in a modern browser. Select audio files with **Open audio** or drag them onto the player. Open the queue to rearrange tracks, and use the gear button to change the interface language.
 
-### Deployment
-
-GitHub Actions deploys the player to GitHub Pages from the main branch.
+GitHub Actions deploys the player to GitHub Pages from the `main` branch.
 
 ## Русский
 
-Diskinity представляет собой локальный браузерный аудиоплеер с анимированным диском, очередью с изменяемым порядком и фоном, который подстраивается под обложку альбома. Аудиофайлы остаются на вашем устройстве.
+Diskinity представляет собой браузерный аудиоплеер в стиле коллекционных дисков и альбомных конвертов. Открывайте свои аудиофайлы, наблюдайте за вращением диска и меняйте обложки, чтобы увидеть, как интерфейс подстраивается под их цвета. Файлы остаются на вашем устройстве.
 
-### Скриншот
-
-![Интерфейс Diskinity](preview.png)
-
-На скриншоте показан интерфейс с локально открытым треком. Аудиозаписи в состав проекта не входят.
+**[Запустить Diskinity](https://sewerdev.github.io/Diskinity/)**
 
 ### Возможности
 
-- Вращающийся диск с неподвижным освещением
-- Цвета фона и логотипа подстраиваются под обложку
-- Перетаскивание аудиофайлов и изменение порядка очереди
-- Переключение треков, громкость и перемотка
-- Режимы повтора плейлиста
-- Адаптивная вёрстка и полноэкранный режим
+- **Анимированный диск** вращается под неподвижным освещением. При переключении треков и смене обложки используются плавные анимации.
+- **Адаптивные цвета** фона и логотипа зависят от среднего цвета обложки.
+- **Обложки и метаданные** извлекаются из аудиофайла, если они доступны. Обложку можно выбрать вручную, а сведения о треке отредактировать в плеере.
+- **Очередь** принимает несколько файлов через перетаскивание и позволяет менять порядок и удалять треки.
+- **Управление воспроизведением** включает переключение треков, перемотку, громкость, отключение звука, остановку и повтор очереди или одного трека.
+- **Адаптивная вёрстка** подстраивается под телефон и компьютер. В совместимых браузерах доступен полноэкранный режим.
+- **Настройки языка** позволяют переключаться между русским и английским. Выбор сохраняется на устройстве.
+- **Горячие клавиши** управляют воспроизведением через пробел, треками через стрелки влево и вправо, громкостью через стрелки вверх и вниз, звуком через M.
+- **Локальное воспроизведение** работает без аккаунта и загрузки аудио на сервер. Поддержка форматов зависит от браузера.
+
+### Скриншоты
+
+Десктопный и мобильный интерфейсы показаны в разделе [Preview](#preview). Аудиозаписи в репозиторий не входят.
 
 ### Запуск
 
-Откройте index.html в современном браузере или [запустите Diskinity](https://sewerdev.github.io/Diskinity/). Выберите аудиофайлы или перетащите их в плеер. При наличии обложки плеер извлекает её из метаданных файла.
+Откройте [Diskinity](https://sewerdev.github.io/Diskinity/) или запустите `index.html` в современном браузере. Выберите файлы кнопкой **Открыть аудио** или перетащите их в плеер. Раскройте очередь для изменения порядка треков, а язык выберите в настройках через кнопку с шестерёнкой.
 
-### Публикация
-
-GitHub Actions публикует плеер на GitHub Pages из ветки main.
+GitHub Actions публикует плеер на GitHub Pages из ветки `main`.
