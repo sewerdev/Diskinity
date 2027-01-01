@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="Diskinity-logo.png" alt="Diskinity" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Diskinity-logo-white.png">
+    <img src="Diskinity-logo.png" alt="Diskinity" width="360">
+  </picture>
 </p>
 
 ## English
